@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Samo — Your AI Receptionist, 24/7 | Call (844) 326-3636 and Hear It Answer</title>
+<meta name="description" content="Samo is the AI receptionist for your business. It answers every call, 24/7 — talks with callers, explains your business, takes orders and requests, answers questions, and arranges callbacks. $79.99/month. Call (844) 326-3636 to hear Samo answer live.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#101e4a;--navy2:#0a1433;--teal:#0e7a6e;--aqua:#22c9a8;--coral:#ff5c2e;--coral2:#ff8a3d;--gold:#ffc53d;--cream:#fff6ea;--paper:#fff;--sand:#f6e8d2;--line:#eadfcb;--muted:#5b6675;--ink:#14213d;--r:22px}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--ink);background:var(--cream);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.04;letter-spacing:-.015em}
+h2{font-size:clamp(1.9rem,6.5vw,3rem)}
+h3{font-size:1.22rem}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:.76rem;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+.eyebrow::before{content:"";width:28px;height:3px;background:var(--coral);border-radius:99px}
+.lede{color:var(--muted);font-size:1.1rem;max-width:640px;margin-top:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:linear-gradient(135deg,var(--coral),var(--coral2));color:#fff;font-weight:800;font-size:1.03rem;text-decoration:none;padding:16px 26px;border-radius:999px;border:0;cursor:pointer;box-shadow:0 12px 26px rgba(255,92,46,.38),inset 0 1px 0 rgba(255,255,255,.35);transition:transform .18s,box-shadow .18s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 18px 34px rgba(255,92,46,.45)}
+.btn.ghost{background:#fff;color:var(--navy);box-shadow:inset 0 0 0 2px var(--navy),0 8px 18px rgba(16,30,74,.12)}
+.btn.navy{background:var(--navy);color:#fff;box-shadow:0 12px 26px rgba(16,30,74,.35)}
+.btn.block{width:100%}
+.btn.small{padding:11px 18px;font-size:.95rem}
+header{position:sticky;top:0;z-index:60;background:rgba(255,246,234,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px;max-width:1140px;margin:0 auto}
+.logo{font-family:'Fraunces',serif;font-size:1.75rem;font-weight:900;text-decoration:none;color:var(--navy)}
+.logo i{font-style:normal;color:var(--coral)}
+.logo small{display:block;font-family:'Inter',sans-serif;font-size:.6rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);line-height:1;margin-top:-4px}
+.nav-links{display:none;gap:26px;font-weight:700;font-size:.95rem}
+.nav-links a{text-decoration:none}
+.nav-links a:hover{color:var(--coral)}
+.nav-cta{display:flex;align-items:center;gap:10px}
+.tel{font-weight:900;text-decoration:none;font-size:.92rem;white-space:nowrap;color:var(--navy)}
+.tel:hover{color:var(--coral)}
+.hero{position:relative;padding:52px 0 34px;background:radial-gradient(800px 420px at 88% -5%,#ffe0b8 0%,transparent 60%),radial-gradient(700px 420px at -8% 30%,#c9f2e6 0%,transparent 55%),linear-gradient(180deg,#fff6ea,#fffaf2)}
+.hero::before{content:"";position:absolute;inset:auto 0 0 0;height:120px;background:linear-gradient(180deg,transparent,rgba(255,255,255,.55));pointer-events:none}
+.hero-grid{display:grid;gap:30px;position:relative}
+.hero h1{font-size:clamp(2.7rem,11vw,4.7rem);margin:16px 0 16px;color:var(--navy)}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--coral),#ff9a3d);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1 u{text-decoration:none;position:relative;white-space:nowrap}
+.hero h1 u::after{content:"";position:absolute;left:0;right:0;bottom:5px;height:12px;background:#ffe1a8;z-index:-1;border-radius:99px}
+.proof{background:#fff;border:1px solid var(--line);border-radius:18px;padding:15px 17px;margin-top:20px;box-shadow:0 14px 30px rgba(16,30,74,.09);display:flex;gap:14px;align-items:center}
+.proof .num{font-family:'Fraunces',serif;font-size:1.45rem;font-weight:900;color:var(--navy);white-space:nowrap}
+.proof .num a{text-decoration:none}
+.proof p{font-size:.92rem;color:var(--muted)}
+.proof p b{color:var(--ink)}
+.price-chip{display:inline-flex;align-items:baseline;gap:8px;background:var(--navy);color:#fff;border-radius:999px;padding:10px 16px;margin-top:18px;font-weight:700;box-shadow:0 10px 22px rgba(16,30,74,.28)}
+.price-chip b{font-size:1.3rem;color:var(--gold)}
+.price-chip span{color:#c9d4f2;font-size:.9rem}
+.hero-actions{display:flex;flex-direction:column;gap:11px;margin-top:22px}
+.hero-actions .btn{width:100%}
+.hero-note{text-align:center;font-size:.9rem;color:var(--muted);margin-top:11px}
+.hero-note a{font-weight:800;color:var(--navy)}
+.checks{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:20px;list-style:none;font-weight:800;font-size:.92rem;color:var(--navy)}
+.checks li::before{content:"✓ ";color:var(--aqua)}
+.phone-wrap{position:relative}
+.phone-wrap::before{content:"";position:absolute;inset:18px -10px -14px 10px;background:linear-gradient(135deg,#ffd9a8,#ffc3b0);border-radius:32px;transform:rotate(2deg);z-index:0}
+.phone{background:linear-gradient(170deg,#16265e,#0a1433);color:#eafffb;border-radius:30px;padding:22px 19px 18px;box-shadow:0 30px 60px rgba(10,20,51,.45);position:relative;z-index:1;border:1px solid rgba(255,255,255,.14)}
+.phone::after{content:"TRY IT LIVE";position:absolute;top:-13px;right:18px;background:var(--gold);color:var(--navy);font-size:.68rem;font-weight:900;letter-spacing:.12em;padding:7px 12px;border-radius:999px;box-shadow:0 8px 18px rgba(0,0,0,.25)}
+.p-top{display:flex;align-items:center;gap:12px}
+.avatar{width:50px;height:50px;border-radius:50%;background:linear-gradient(135deg,var(--aqua),#0e7a6e);display:grid;place-items:center;font-size:1.55rem;flex:none;box-shadow:0 0 0 4px rgba(34,201,168,.25);animation:float 3.2s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+.p-top b{display:block;font-size:1.06rem}
+.p-top span{font-size:.86rem;color:#a9c2d8}
+.live{color:#2ee6a8;font-weight:800}
+.dot{display:inline-block;width:9px;height:9px;background:#2ee6a8;border-radius:50%;margin-right:6px;animation:pulse 1.6s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(46,230,168,.5)}55%{box-shadow:0 0 0 7px rgba(46,230,168,0)}}
+.timer{margin-left:auto;text-align:right;font-variant-numeric:tabular-nums}
+.timer b{font-size:1.05rem}
+.timer span{display:block;font-size:.68rem;letter-spacing:.12em;color:#a9c2d8;font-weight:800}
+.wave{display:flex;align-items:center;gap:4px;height:34px;margin:18px 2px 6px}
+.wave i{flex:1;background:linear-gradient(180deg,var(--aqua),#ff8a3d);border-radius:99px;height:30%;animation:wave 1.1s ease-in-out infinite}
+.wave i:nth-child(2n){animation-delay:.15s}.wave i:nth-child(3n){animation-delay:.3s}.wave i:nth-child(4n){animation-delay:.45s}.wave i:nth-child(5n){animation-delay:.6s}
+@keyframes wave{0%,100%{height:22%}50%{height:100%}}
+.wave.paused i{animation-play-state:paused;height:26%}
+.scenarios{display:flex;gap:8px;margin:14px 0 12px;flex-wrap:wrap}
+.scenarios button{border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.09);color:#fff;border-radius:999px;padding:9px 13px;font:inherit;font-weight:700;font-size:.86rem;cursor:pointer}
+.scenarios button.active{background:var(--gold);color:var(--navy);border-color:var(--gold)}
+.chat{display:flex;flex-direction:column;gap:10px;min-height:248px}
+.bubble{max-width:90%;padding:12px 14px;border-radius:17px;font-size:.97rem;line-height:1.45;animation:rise .35s ease}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.bubble.samo{background:#1d3a5e;border-bottom-left-radius:5px;align-self:flex-start}
+.bubble.caller{background:#fff;color:var(--ink);border-bottom-right-radius:5px;align-self:flex-end}
+.bubble small{display:block;font-size:.66rem;font-weight:900;letter-spacing:.11em;text-transform:uppercase;opacity:.65;margin-bottom:4px}
+.typing{display:inline-flex;gap:5px;padding:4px 2px}
+.typing i{width:8px;height:8px;background:#8fd8c6;border-radius:50%;animation:blink 1s infinite}
+.typing i:nth-child(2){animation-delay:.18s}.typing i:nth-child(3){animation-delay:.36s}
+@keyframes blink{0%,100%{opacity:.3}50%{opacity:1}}
+.call-bar{display:flex;gap:10px;margin-top:16px}
+.call-bar a{flex:1;text-align:center;text-decoration:none;font-weight:900;padding:14px 8px;border-radius:999px;font-size:.97rem}
+.call-now{background:linear-gradient(135deg,var(--coral),var(--coral2));color:#fff;box-shadow:0 10px 22px rgba(255,92,46,.4)}
+.play{background:#fff;color:var(--navy)}
+.demo-note{font-size:.82rem;color:#a9c2d8;text-align:center;margin-top:11px}
+.strip{background:var(--navy);color:#fff;padding:17px 0;overflow:hidden}
+.marquee{display:flex;gap:0;width:max-content;animation:scroll 26s linear infinite}
+.marquee span{white-space:nowrap;font-weight:800;font-size:.95rem;padding:0 22px;color:#dbe6ff}
+.marquee b{color:var(--gold)}
+@keyframes scroll{to{transform:translateX(-50%)}}
+section{padding:62px 0}
+section.alt{background:#fff}
+section.dark{background:linear-gradient(170deg,#16265e,#0a1433);color:#fff}
+section.dark .lede{color:#c4d2ea}
+.cards{display:grid;gap:15px;margin-top:30px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px;box-shadow:0 10px 26px rgba(16,30,74,.06);transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 20px 38px rgba(16,30,74,.13)}
+.card .icon{width:54px;height:54px;border-radius:16px;background:linear-gradient(135deg,#fff0dd,#ffe3c2);display:grid;place-items:center;font-size:1.7rem;margin-bottom:14px}
+.card h3{margin-bottom:7px;color:var(--navy)}
+.card p{color:var(--muted);font-size:.99rem}
+.steps{display:grid;gap:15px;margin-top:30px;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px;position:relative;box-shadow:0 10px 26px rgba(16,30,74,.06)}
+.step::before{counter-increment:s;content:"0" counter(s);position:absolute;top:20px;right:22px;font-family:'Fraunces',serif;font-weight:900;font-size:1.6rem;color:#ffd9a8}
+.step h3{color:var(--navy);margin-bottom:7px;padding-right:48px}
+.step p{color:var(--muted)}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.pills span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:11px 17px;font-weight:800;font-size:.95rem;box-shadow:0 6px 14px rgba(16,30,74,.05)}
+.pills span:hover{border-color:var(--aqua);color:var(--teal)}
+.compare{overflow-x:auto;margin-top:28px;border-radius:20px;border:1px solid var(--line);box-shadow:0 16px 34px rgba(16,30,74,.08)}
+table{width:100%;border-collapse:collapse;background:#fff;min-width:580px}
+th,td{padding:15px 17px;text-align:left;font-size:.97rem;border-bottom:1px solid var(--line)}
+th{background:var(--navy);color:#fff}
+th:last-child{background:var(--teal)}
+td:last-child{font-weight:800;color:var(--teal)}
+td:first-child{color:var(--muted)}
+.pricing{display:grid;gap:18px;margin-top:32px}
+.plan{background:#fff;border:1px solid var(--line);border-radius:26px;padding:30px 25px;position:relative;box-shadow:0 16px 36px rgba(16,30,74,.08)}
+.plan.featured{border:2px solid var(--teal);background:linear-gradient(180deg,#fff,#f2fbf8)}
+.plan .tag{position:absolute;top:-14px;left:24px;background:linear-gradient(135deg,var(--coral),var(--coral2));color:#fff;font-size:.72rem;font-weight:900;letter-spacing:.11em;text-transform:uppercase;padding:8px 12px;border-radius:999px}
+.plan h3{font-size:1.5rem;color:var(--navy)}
+.plan .amount{font-family:'Fraunces',serif;font-size:3.3rem;line-height:1;margin:15px 0 4px;color:var(--navy)}
+.plan .amount span{font-family:'Inter',sans-serif;font-size:1rem;color:var(--muted);font-weight:700}
+.plan ul{list-style:none;margin:20px 0 24px;display:grid;gap:11px}
+.plan li{padding-left:29px;position:relative}
+.plan li::before{content:"✓";position:absolute;left:0;color:var(--aqua);font-weight:900}
+.fine{font-size:.9rem;color:var(--muted);text-align:center;margin-top:18px}
+.signup-grid{display:grid;gap:28px}
+.form-card{background:#fff;border:1px solid var(--line);border-radius:26px;padding:25px 21px;box-shadow:0 24px 50px rgba(10,20,51,.22)}
+.form-card h3{font-size:1.5rem;color:var(--navy);margin-bottom:6px}
+.form-card>p{color:var(--muted);font-size:.98rem;margin-bottom:8px}
+label{display:block;font-weight:800;font-size:.9rem;margin:15px 0 6px}
+input,select,textarea{width:100%;padding:14px;border:2px solid var(--line);border-radius:13px;font:inherit;font-size:1rem;background:#fffdf8}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--aqua);background:#fff}
+.hint{font-size:.85rem;color:var(--muted);font-weight:400;margin-top:6px}
+.plan-pick{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.plan-pick label{margin:0;border:2px solid var(--line);border-radius:15px;padding:14px;cursor:pointer;font-size:.94rem;position:relative}
+.plan-pick input{position:absolute;opacity:0;pointer-events:none}
+.plan-pick label:has(input:checked){border-color:var(--teal);background:#eef7f4;box-shadow:0 8px 18px rgba(14,122,110,.14)}
+.plan-pick b{display:block;font-size:1.03rem}
+.success{display:none;background:#eef7f4;border:2px solid var(--aqua);border-radius:16px;padding:20px;margin-top:18px}
+.success h3{color:var(--teal);margin-bottom:6px}
+.signup-side h2{color:#fff}
+.signup-side ul{list-style:none;margin-top:24px;display:grid;gap:14px}
+.signup-side li{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:16px;padding:16px 18px;color:#dbe6ff}
+.signup-side li b{color:#fff}
+details{background:#fff;border:1px solid var(--line);border-radius:17px;padding:19px 21px;margin-top:12px;box-shadow:0 8px 18px rgba(16,30,74,.04)}
+summary{font-weight:800;font-size:1.04rem;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:14px;color:var(--navy)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.5rem;color:var(--coral);line-height:1}
+details[open ] summary::after{content:"–"}
+details p{color:var(--muted);margin-top:11px}
+.final{text-align:center;background:linear-gradient(135deg,#16265e,#0a1433 55%,#0e7a6e);color:#fff;border-radius:28px;padding:42px 22px;margin:0 20px;box-shadow:0 26px 55px rgba(10,20,51,.35);position:relative;overflow:hidden}
+.final::before{content:"";position:absolute;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(255,197,61,.35),transparent 65%);top:-130px;right:-80px}
+.final h2{color:#fff;position:relative}
+.final p{color:#c4d2ea;max-width:580px;margin:12px auto 24px;position:relative}
+.final .btn{margin:4px;position:relative}
+footer{background:var(--navy2);color:#a9c2d8;padding:44px 0 112px;font-size:.93rem}
+footer .wrap{display:grid;gap:24px}
+footer a{color:#fff;text-decoration:none;font-weight:800}
+footer .logo{color:#fff}
+.foot-big{font-family:'Fraunces',serif;color:#fff;font-size:1.55rem;line-height:1.2}
+.sticky-cta{position:fixed;left:12px;right:12px;bottom:12px;z-index:70;display:flex;gap:10px;background:rgba(10,20,51,.97);backdrop-filter:blur(8px);border-radius:999px;padding:8px;box-shadow:0 16px 36px rgba(0,0,0,.38)}
+.sticky-cta a{flex:1;text-align:center;text-decoration:none;font-weight:900;padding:14px 8px;border-radius:999px;font-size:.98rem}
+.sticky-cta .call{background:linear-gradient(135deg,var(--coral),var(--coral2));color:#fff}
+.sticky-cta .go{background:#fff;color:var(--navy)}
+@media(min-width:760px){
+  .nav-links{display:flex}
+  .hero{padding:76px 0 52px}
+  .hero-grid{grid-template-columns:1.02fr .98fr;align-items:center;gap:48px}
+  .hero-actions{flex-direction:row}
+  .hero-actions .btn{width:auto}
+  .hero-note{text-align:left}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(3,1fr)}
+  .pricing{grid-template-columns:1fr 1fr;align-items:start}
+  .signup-grid{grid-template-columns:1fr 1fr;align-items:start}
+  .form-card{padding:32px 29px}
+  footer .wrap{grid-template-columns:1.4fr 1fr 1fr}
+  footer{padding-bottom:44px}
+  .sticky-cta{display:none}
+}
+@media(min-width:1020px){.cards{grid-template-columns:repeat(3,1fr)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="nav" aria-label="Main">
+    <a class="logo" href="#top">Samo<i>.</i><small>AI Receptionist</small></a>
+    <div class="nav-links">
+      <a href="#how">How it works</a>
+      <a href="#what">What Samo does</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <div class="nav-cta">
+      <a class="tel" href="tel:+18443263636">📞 (844) 326-3636</a>
+      <a class="btn small" href="#signup">Sign up</a>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+
+  <section class="hero" style="padding-top:52px">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">AI receptionist · For businesses nationwide</span>
+        <h1>Every call answered.<br><em>Even at 2 a.m.</em></h1>
+        <p class="lede">Samo is the AI receptionist for your business. It talks with your callers, explains what you do, takes orders and requests, answers questions, and arranges callbacks — 24 hours a day, 7 days a week. It never misses a call.</p>
+        <div class="proof">
+          <div class="num"><a href="tel:+18443263636">(844)<br>326-3636</a></div>
+          <p><b>Don't take our word for it — call it.</b><br>That number is Samo. Call now and hear Samo answer for real, live, in about two seconds.</p>
+        </div>
+        <p class="price-chip"><b>$79.99</b><span>/ month · Standard plan</span></p>
+        <div class="hero-actions">
+          <a class="btn" href="#signup">Get Samo for my business →</a>
+          <a class="btn ghost" href="tel:+18443263636">📞 Call Samo now</a>
+        </div>
+        <p class="hero-note">The fastest way to judge Samo is to hear it. <a href="tel:+18443263636">Call (844) 326-3636</a> — Samo answers live.</p>
+        <ul class="checks">
+          <li>Answers 24/7</li>
+          <li>No missed calls</li>
+          <li>No phone menus</li>
+          <li>Set up in minutes</li>
+        </ul>
+      </div>
+
+      <div class="phone-wrap">
+        <div class="phone" aria-label="Example of a live call with Samo">
+          <div class="p-top">
+            <div class="avatar" aria-hidden="true">☎️</div>
+            <div><b>Samo is on the line</b><span><span class="dot"></span><span class="live">Live now</span> · Your business line</span></div>
+            <div class="timer"><b id="timer">00:00</b><span>CALL TIME</span></div>
+          </div>
+          <div class="wave paused" id="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="scenarios" role="group" aria-label="Choose an example call">
+            <button class="active" type="button" data-scene="book">📅 A booking</button>
+            <button type="button" data-scene="order">🛒 An order</button>
+            <button type="button" data-scene="ask">❓ A question</button>
+          </div>
+          <div class="chat" id="chat"></div>
+          <div class="call-bar">
+            <a class="call-now" href="tel:+18443263636">Call (844) 326-3636</a>
+            <a class="play" href="#" id="play-btn" onclick="return playCall(event)">▶ Play the call</a>
+          </div>
+          <p class="demo-note">An example conversation, so you can see how Samo talks with a caller. To hear the real thing, call the number above.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip" aria-hidden="true"><div class="marquee">
+    <span><b>24/7</b> answering</span><span>·</span><span><b>Orders</b> taken</span><span>·</span><span><b>Questions</b> answered</span><span>·</span><span><b>Callbacks</b> arranged</span><span>·</span><span><b>Every call</b> answered</span><span>·</span><span><b>$79.99/mo</b> standard plan</span><span>·</span>
+    <span><b>24/7</b> answering</span><span>·</span><span><b>Orders</b> taken</span><span>·</span><span><b>Questions</b> answered</span><span>·</span><span><b>Callbacks</b> arranged</span><span>·</span><span><b>Every call</b> answered</span><span>·</span><span><b>$79.99/mo</b> standard plan</span><span>·</span>
+  </div></div>
+
+  <section id="what">
+    <div class="wrap">
+      <span class="eyebrow">What Samo does</span>
+      <h2>A real receptionist.<br>On every single call.</h2>
+      <p class="lede">Not a phone menu. Not voicemail. Samo talks with the person calling — in plain, natural conversation — and handles the call the way a good receptionist would.</p>
+      <div class="cards">
+        <article class="card"><div class="icon" aria-hidden="true">💬</div><h3>Talks with callers</h3><p>Samo greets each caller, listens to what they need, and responds in a natural conversation — no pressing 1 for this and 2 for that.</p></article>
+        <article class="card"><div class="icon" aria-hidden="true">🏪</div><h3>Explains your business</h3><p>Hours, location, services, prices, policies — Samo explains your business clearly, using the details you give it.</p></article>
+        <article class="card"><div class="icon" aria-hidden="true">🛒</div><h3>Takes orders &amp; requests</h3><p>Orders, bookings, appointments, service requests, and messages — taken down accurately and passed on to you.</p></article>
+        <article class="card"><div class="icon" aria-hidden="true">❓</div><h3>Answers questions</h3><p>The questions callers ask every day, answered on the spot — so they do not have to wait for a callback to get a simple answer.</p></article>
+        <article class="card"><div class="icon" aria-hidden="true">↩️</div><h3>Arranges callbacks</h3><p>When a caller needs you personally, Samo takes their details and arranges a callback — with a clear note of what the call was about.</p></article>
+        <article class="card"><div class="icon" aria-hidden="true">🌙</div><h3>Never misses a call</h3><p>Nights, weekends, holidays, lunch breaks, busy days — Samo answers 24/7, so a caller never reaches a ringing phone or voicemail.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" class="alt">
+    <div class="wrap">
+      <span class="eyebrow">How it works</span>
+      <h2>From missed calls to answered calls — in three steps.</h2>
+      <div class="steps">
+        <article class="step"><h3>Tell Samo about your business</h3><p>When you sign up, tell Samo your hours, services, prices, and how you want calls handled. Samo uses your details on every call.</p></article>
+        <article class="step"><h3>Point your calls to Samo</h3><p>Calls to your business number are answered by Samo — whenever you are busy, closed, or away. Your number stays yours.</p></article>
+        <article class="step"><h3>Every caller gets an answer</h3><p>Samo talks with each caller, takes the order, request, or message, and sends it straight to you. You stay in control of what happens next.</p></article>
+      </div>
+      <p style="text-align:center;margin-top:30px"><a class="btn navy" href="tel:+18443263636">Hear it for yourself — call (844) 326-3636 →</a></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <span class="eyebrow">Who Samo is for</span>
+      <h2>Any business that gets calls.<br>Anywhere in the country.</h2>
+      <p class="lede">If your phone rings with customers, clients, or patients — Samo is built for you. One plan, one price, for businesses nationwide.</p>
+      <div class="pills">
+        <span>🛠️ Home services</span><span>⚖️ Law offices</span><span>🏥 Clinics &amp; dental</span><span>💇 Salons &amp; spas</span><span>🏠 Real estate</span><span>🍽️ Restaurants</span><span>🛍️ Shops &amp; retail</span><span>🚗 Auto &amp; repair</span><span>📋 Professional services</span><span>🏢 Small offices</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <span class="eyebrow">The difference</span>
+      <h2>What your callers get now — and what they get with Samo.</h2>
+      <div class="compare">
+        <table>
+          <thead><tr><th>When a customer calls…</th><th>Without Samo</th><th>With Samo</th></tr></thead>
+          <tbody>
+            <tr><td>During business hours, while you are with a customer</td><td>Rings out, or goes to voicemail</td><td>Answered — and helped</td></tr>
+            <tr><td>At night or on the weekend</td><td>Voicemail</td><td>Answered — 24/7</td></tr>
+            <tr><td>With a simple question</td><td>Waits for a callback</td><td>Answered on the spot</td></tr>
+            <tr><td>Ready to order or book</td><td>May call a competitor instead</td><td>Order or booking taken</td></tr>
+            <tr><td>Needs a callback from you</td><td>A message you may miss</td><td>Details taken, callback arranged</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <div class="wrap">
+      <span class="eyebrow">Pricing</span>
+      <h2>One clear price. No surprises.</h2>
+      <p class="lede">No per-minute charges. No setup maze. The Standard plan is $79.99 a month — Samo answering your calls, 24/7. And before you pay anything, you can hear exactly what you are getting: call Samo live.</p>
+      <div class="pricing">
+        <article class="plan featured">
+          <span class="tag">Most popular</span>
+          <h3>Standard</h3>
+          <p class="amount">$79.99<span> / month</span></p>
+          <p style="color:var(--muted)">The full AI receptionist for your business.</p>
+          <ul>
+            <li>Answers every call, 24/7</li>
+            <li>Talks with callers in natural conversation</li>
+            <li>Explains your business, hours &amp; services</li>
+            <li>Takes orders, requests &amp; bookings</li>
+            <li>Answers callers' questions</li>
+            <li>Arranges callbacks, with clear notes</li>
+          </ul>
+          <a class="btn block" href="#signup">Sign up — Standard $79.99/mo</a>
+        </article>
+        <article class="plan">
+          <h3>Premium</h3>
+          <p class="amount" style="font-size:1.9rem">By callback</p>
+          <p style="color:var(--muted)">For businesses that need more — a premium option is available. Talk with us and we will find the right fit for your business.</p>
+          <ul>
+            <li>Everything in Standard</li>
+            <li>A premium option, tailored to your business</li>
+            <li>Arranged by callback — no price guessing</li>
+          </ul>
+          <a class="btn ghost block" href="#signup">Request a Premium callback</a>
+          <p class="hint" style="margin-top:12px">Choose “Premium — callback” in the sign-up form below and we will call you back to talk it through.</p>
+        </article>
+      </div>
+      <p class="fine">Questions before you sign up? Call Samo at <a href="tel:+18443263636" style="font-weight:800;color:var(--ink)">(844) 326-3636</a> — Samo will answer.</p>
+    </div>
+  </section>
+
+  <section class="dark" id="signup">
+    <div class="wrap signup-grid">
+      <div class="signup-side">
+        <span class="eyebrow" style="color:var(--gold)">Sign up</span>
+        <h2>Get Samo for your business.</h2>
+        <p class="lede">Fill in the form and choose your plan. It takes about a minute.</p>
+        <ul>
+          <li><b>Standard — $79.99/month.</b><br>Sign up here and Samo starts answering for your business.</li>
+          <li><b>Premium — by callback.</b><br>Choose Premium in the form and we will call you back to arrange it. No premium price is charged or quoted on this page.</li>
+          <li><b>Not sure yet?</b><br>Call <a href="tel:+18443263636">(844) 326-3636</a> first and hear Samo answer live — then decide.</li>
+        </ul>
+      </div>
+      <form class="form-card" id="signup-form" action="#signup" method="post" onsubmit="return samoSignup(event)">
+        <h3>Sign up for Samo</h3>
+        <p>Standard is $79.99/month. Premium is arranged by callback.</p>
+        <label for="biz">Business name *</label>
+        <input id="biz" name="business" type="text" autocomplete="organization" placeholder="Your business name" required>
+        <label for="name">Your name *</label>
+        <input id="name" name="name" type="text" autocomplete="name" placeholder="Your full name" required>
+        <label for="email">Email *</label>
+        <input id="email" name="email" type="email" autocomplete="email" placeholder="you@yourbusiness.com" required>
+        <label for="phone">Business phone *</label>
+        <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="(555) 123-4567" required>
+        <label>Choose your plan *</label>
+        <div class="plan-pick">
+          <label><input type="radio" name="plan" value="Standard — $79.99/month" checked><b>Standard</b>$79.99 / month</label>
+          <label><input type="radio" name="plan" value="Premium — by callback"><b>Premium</b>By callback</label>
+        </div>
+        <label for="notes">Anything Samo should know? <span style="font-weight:400;color:var(--muted)">(optional)</span></label>
+        <textarea id="notes" name="notes" rows="3" placeholder="Example: We are closed on Sundays. Bookings are by appointment only."></textarea>
+        <p style="margin:18px 0 0"><button class="btn block" type="submit" id="submit-btn">Sign up — get Samo answering →</button></p>
+        <p class="hint">By signing up, you agree to be contacted about setting up Samo for your business.</p>
+        <div class="success" id="success" role="status">
+          <h3>✓ Thank you — your sign-up is in.</h3>
+          <p id="success-text">We have your details. Samo will be set up for your business, and confirmation will be sent to the email you gave.</p>
+          <p style="margin-top:10px">Want to hear Samo right now? Call <a href="tel:+18443263636" style="font-weight:800">(844) 326-3636</a>.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap" style="max-width:760px">
+      <span class="eyebrow">Questions</span>
+      <h2>Asked by every business owner.</h2>
+      <details open><summary>What exactly is Samo?</summary><p>Samo is an AI receptionist for your business. It answers your phone calls, talks with callers in natural conversation, explains your business, takes orders and requests, answers questions, and arranges callbacks — 24 hours a day, 7 days a week.</p></details>
+      <details><summary>How much does Samo cost?</summary><p>The Standard plan is $79.99 a month. A premium option also exists and is sold by callback only — choose “Premium — callback” in the sign-up form and we will call you back to talk it through.</p></details>
+      <details><summary>Can I hear Samo before I sign up?</summary><p>Yes — that is the best way to judge it. Call <a href="tel:+18443263636" style="font-weight:800">(844) 326-3636</a> and Samo will answer live. Ask it a question, place a test order, or ask for a callback.</p></details>
+      <details><summary>What happens when I am busy or closed?</summary><p>Samo answers. Nights, weekends, holidays, and busy moments are exactly when calls are most often missed — Samo answers them all, so callers never reach a ringing phone or voicemail.</p></details>
+      <details><summary>What does Samo do with an order or a request?</summary><p>Samo takes it down — what the caller wants, when they want it, and their details — and passes it on to you, so you can act on it.</p></details>
+      <details><summary>What if a caller needs to speak to me personally?</summary><p>Samo takes the caller's details and arranges a callback, with a clear note of what the call was about — so you can call back knowing exactly what they need.</p></details>
+      <details><summary>Does Samo work for my kind of business?</summary><p>Samo is for businesses nationwide — home services, law offices, clinics, salons, real estate, restaurants, shops, auto repair, professional services, and small offices. When you sign up, you tell Samo about your business, and it uses your details on every call.</p></details>
+      <details><summary>Do I keep my business phone number?</summary><p>Yes. Your number stays yours. Samo answers the calls that come to your business.</p></details>
+    </div>
+  </section>
+
+  <div class="final">
+    <h2>Stop missing calls.<br>Start answering every one.</h2>
+    <p>Call Samo now and hear it answer live — or sign up for $79.99/month and let Samo take it from there.</p>
+    <a class="btn" href="#signup">Get Samo — $79.99/month →</a>
+    <a class="btn ghost" href="tel:+18443263636">📞 (844) 326-3636</a>
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="logo" href="#top">Samo<i>.</i></a>
+      <p class="foot-big" style="margin-top:12px">Your AI receptionist.<br>Every call answered, 24/7.</p>
+      <p style="margin-top:12px">Call Samo: <a href="tel:+18443263636">(844) 326-3636</a></p>
+    </div>
+    <div>
+      <p style="color:#fff;font-weight:800;margin-bottom:10px">On this page</p>
+      <p><a href="#what">What Samo does</a><br><a href="#how">How it works</a><br><a href="#pricing">Pricing</a><br><a href="#signup">Sign up</a><br><a href="#faq">FAQ</a></p>
+    </div>
+    <div>
+      <p style="color:#fff;font-weight:800;margin-bottom:10px">The short version</p>
+      <p>Standard plan: $79.99/month.<br>Premium: available by callback.<br>For businesses nationwide.</p>
+    </div>
+  </div>
+  <div class="wrap" style="margin-top:28px;border-top:1px solid rgba(255,255,255,.14);padding-top:18px">
+    <p>© 2026 Samo. All rights reserved. · Samo is an AI receptionist service for businesses.</p>
+  </div>
+</footer>
+
+<div class="sticky-cta" role="navigation" aria-label="Quick actions">
+  <a class="call" href="tel:+18443263636">📞 Call Samo</a>
+  <a class="go" href="#signup">Sign up — $79.99/mo</a>
+</div>
+
+<script>
+var SCENES={
+ book:[["caller","Hi — are you open on Saturday?"],["samo","Yes, we are. Saturday hours are 9 to 5. Would you like to book a time?"],["caller","Yes, please — Saturday morning if you have it."],["samo","Done. I have you down for Saturday at 10 a.m. I will send a confirmation, and we will call you back if anything changes."]],
+ order:[["caller","Hi, I would like to order two of your large gift boxes for delivery on Friday."],["samo","Of course. Two large gift boxes, for delivery on Friday. What is the delivery address?"],["caller","14 Maple Street. And can you add a card that says “Happy Birthday, Ana”?"],["samo","Done — two large gift boxes, delivered Friday to 14 Maple Street, with a card for Ana. I will pass the order straight on."]],
+ ask:[["caller","Hi, do you take walk-ins, or do I need an appointment?"],["samo","Walk-ins are welcome on weekdays before 4 p.m. After that, and on Saturdays, we book by appointment — would you like me to book you in?"],["caller","That helps, thanks. What time do you close today?"],["samo","We close at 6 p.m. today. Is there anything else I can help with?"]]
+};
+var scene='book', playing=false, timerInt=null, secs=0;
+function fmt(s){return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');}
+function playCall(e){
+  if(e) e.preventDefault();
+  if(playing) return false;
+  playing=true; secs=0;
+  var chat=document.getElementById('chat'); chat.innerHTML='';
+  document.getElementById('wave').classList.remove('paused');
+  document.getElementById('play-btn').textContent='♪ Playing…';
+  document.getElementById('timer').textContent='00:00';
+  timerInt=setInterval(function(){secs++; document.getElementById('timer').textContent=fmt(secs);},1000);
+  var lines=SCENES[scene], i=0;
+  function next(){
+    if(i>=lines.length){
+      playing=false; clearInterval(timerInt);
+      document.getElementById('wave').classList.add('paused');
+      document.getElementById('play-btn').textContent='↻ Replay the call';
+      return;
+    }
+    var t=document.createElement('div'); t.className='bubble '+lines[i][0];
+    t.innerHTML='<small>'+(lines[i][0]==='samo'?'Samo':'Caller')+'</small><span class="typing"><i></i><i></i><i></i></span>';
+    chat.appendChild(t);
+    setTimeout(function(){
+      t.innerHTML='<small>'+(lines[i][0]==='samo'?'Samo':'Caller')+'</small>'+lines[i][1];
+      i++; setTimeout(next, 650);
+    }, 750);
+  }
+  next();
+  return false;
+}
+document.querySelectorAll('.scenarios button').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelectorAll('.scenarios button').forEach(function(x){x.classList.remove('active');});
+    b.classList.add('active'); scene=b.getAttribute('data-scene');
+    if(!playing){ document.getElementById('chat').innerHTML=''; playCall(); }
+  });
+});
+function samoSignup(e){
+  e.preventDefault();
+  var f=document.getElementById('signup-form');
+  if(!f.checkValidity()){f.reportValidity();return false;}
+  var biz=document.getElementById('biz').value.trim();
+  var plan=(f.querySelector('input[name="plan"]:checked')||{}).value||'Standard';
+  var msg=document.getElementById('success-text');
+  if(plan.indexOf('Premium')===0){
+    msg.textContent='Thank you, '+biz+'. You chose Premium — we will call you back to arrange it. No premium price is charged on this page.';
+  }else{
+    msg.textContent='Thank you, '+biz+'. You chose Standard at $79.99/month. Samo will be set up for your business, and confirmation will be sent to the email you gave.';
+  }
+  document.getElementById('success').style.display='block';
+  document.getElementById('submit-btn').textContent='✓ Sign-up received';
+  document.getElementById('success').scrollIntoView({behavior:'smooth',block:'center'});
+  return false;
+}
+window.addEventListener('load',function(){ setTimeout(playCall, 700); });
+</script>
+</body>
+</html>
