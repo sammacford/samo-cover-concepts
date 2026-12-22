@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sign Up — Get Samo for Your Business | (844) 326-3636</title>
-<meta name="description" content="Sign up for Samo: Standard is $79.99/month, and Premium is $188/month, with 1,000 included minutes, arranged by callback. Fill in your business details — it takes about a minute.">
+<meta name="description" content="Sign up for Samo: Standard is $79.99/month, and Premium is $188/month, with 1,000 included minutes, arranged by callback. Minutes beyond the 1,000 included minutes are $0.25 per minute. Fill in your business details — it takes about a minute.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -73,14 +73,14 @@ footer a{color:#fff}.flinks{display:flex;flex-wrap:wrap;gap:8px 18px;margin:16px
 <h1>Get Samo for your business.</h1>
 <p class="lede">Fill in the form and choose your plan. It takes about a minute.</p>
 <p><strong>Standard — $79.99/month.</strong> Sign up here and Samo starts answering for your business.</p>
-<p><strong>Premium — $188/month, with 1,000 included minutes, arranged by callback.</strong> Choose Premium in the form and we will call you back to set it up.</p>
+<p><strong>Premium — $188/month, with 1,000 included minutes, arranged by callback.</strong> Choose Premium in the form and we will call you back to set it up. Minutes beyond the 1,000 included minutes are $0.25 per minute.</p>
 <p>Not sure yet? Call <a href="tel:+18443263636">(844) 326-3636</a> first and hear Samo answer live — then decide.</p>
 </div>
 
 <section><div class="wrap">
 <form id="signupForm" action="#" method="post">
 <h2 style="font-size:28px">Sign up for Samo</h2>
-<p>Standard is $79.99/month. Premium is $188/month, with 1,000 included minutes, arranged by callback.</p>
+<p>Standard is $79.99/month. Premium is $188/month, with 1,000 included minutes, arranged by callback. Minutes beyond the 1,000 included minutes are $0.25 per minute.</p>
 <label for="business">Business name *</label>
 <input id="business" name="business" type="text" required autocomplete="organization">
 <label for="name">Your name *</label>
@@ -98,7 +98,7 @@ footer a{color:#fff}.flinks{display:flex;flex-wrap:wrap;gap:8px 18px;margin:16px
 <label><input type="radio" name="plan" value="standard" checked> <b>Standard</b><span>$79.99 / month</span></label>
 <label><input type="radio" name="plan" value="premium"> <b>Premium</b><span>$188 / month · 1,000 included minutes · Arranged by callback</span></label>
 </div></fieldset>
-<div class="notice" id="premiumNotice"><strong>Premium — $188/month · 1,000 included minutes · Arranged by callback.</strong> Thank you for choosing Premium. We will call you back to talk it through and set it up. The price is $188/month, with 1,000 included minutes.</div>
+<div class="notice" id="premiumNotice"><strong>Premium — $188/month · 1,000 included minutes · Arranged by callback.</strong> Thank you for choosing Premium. We will call you back to talk it through and set it up. The price is $188/month, with 1,000 included minutes. Minutes beyond the 1,000 included minutes are $0.25 per minute.</div>
 <label for="notes">Anything Samo should know? (optional)</label>
 <textarea id="notes" name="notes" placeholder="Your hours, services, prices, and how you want calls handled — in your own words."></textarea>
 <div style="margin-top:18px"><button class="btn btn-orange" type="submit" style="width:100%">Sign up — get Samo answering →</button></div>
@@ -123,7 +123,7 @@ footer a{color:#fff}.flinks{display:flex;flex-wrap:wrap;gap:8px 18px;margin:16px
 <div class="card"><div class="stepnum">02</div><h3>Your calls point to Samo</h3><p>We talk through how calls to your business number reach Samo. Your number stays yours.</p></div>
 <div class="card"><div class="stepnum">03</div><h3>Samo answers, 24/7</h3><p>Every caller gets an answer, and every order, booking, message, and callback is passed on to you.</p></div>
 </div>
-<p style="margin-top:14px"><strong>If you chose Premium:</strong> you get a callback. Premium is $188/month, with 1,000 included minutes, and the callback is how we set it up with you — we call you back, talk through what you need, and arrange Premium with you.</p>
+<p style="margin-top:14px"><strong>If you chose Premium:</strong> you get a callback. Premium is $188/month, with 1,000 included minutes, and the callback is how we set it up with you — we call you back, talk through what you need, and arrange Premium with you. Minutes beyond the 1,000 included minutes are $0.25 per minute.</p>
 </div></section>
 
 <section><div class="wrap"><div class="final">
@@ -147,7 +147,7 @@ document.querySelectorAll('input[name="plan"]').forEach(r=>r.addEventListener("c
 form.addEventListener("submit",e=>{e.preventDefault();if(!form.checkValidity()){form.reportValidity();return}
 const premium=document.querySelector('input[name="plan"]:checked').value==="premium";
 title.textContent=premium?"Thank you — your Premium callback is requested.":"Thank you — you are signed up for Standard.";
-text.textContent=premium?"Here is what happens next: Premium is $188/month, with 1,000 included minutes, and we will call you back to talk it through and set it up.":"Here is what happens next:";
+text.textContent=premium?"Here is what happens next: Premium is $188/month, with 1,000 included minutes, and we will call you back to talk it through and set it up. Minutes beyond the 1,000 included minutes are $0.25 per minute.":"Here is what happens next:";
 success.querySelector("ol").innerHTML=premium?"<li><strong>We call you back</strong> — to talk through what you need and set up Premium, Samo's much more expensive, higher-end service at $188/month with 1,000 included minutes, with you.</li><li><strong>We confirm your business details</strong> — hours, services, prices, and how you want calls handled.</li><li><strong>Samo starts answering</strong> — every call, 24/7.</li>":"<li><strong>We contact you</strong> — to confirm your business details and how you want calls handled.</li><li><strong>We help you point your calls to Samo</strong> — your business number stays yours.</li><li><strong>Samo starts answering</strong> — every call, 24/7, with orders, bookings, messages, and callbacks passed on to you.</li>";
 success.classList.add("show");success.scrollIntoView({behavior:"smooth"})});
 </script>
