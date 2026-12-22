@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pricing — Samo Standard $79.99/month, Premium $188/month | (844) 326-3636</title>
-<meta name="description" content="Samo pricing: Standard is $79.99/month. Premium is Samo's much more expensive, higher-end service at $188/month, with 1,000 included minutes, arranged by callback. Minutes beyond the 1,000 included minutes are $0.25 per minute. See exactly what Standard includes.">
+<meta name="description" content="Samo pricing: Standard is $79.99/month, with 3,000 included minutes. Minutes beyond the 3,000 included minutes are $0.03 per minute. Premium is Samo's most natural, human-sounding service at $188/month, with 1,000 included minutes, arranged by callback. Minutes beyond the 1,000 included minutes are $0.25 per minute. See exactly what Standard includes, and all 19 Premium benefits.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -40,6 +40,17 @@ h2{font-size:clamp(27px,7vw,40px);margin:8px 0 12px}
 .premcard .amt{font-family:Fraunces,serif;font-size:48px;color:var(--navy)}
 .premcard ul{list-style:none;margin:12px 0}.premcard li{padding:5px 0}.premcard li:before{content:"✓ ";color:var(--teal)}
 .premtag{display:inline-block;background:var(--gold);color:var(--navy);font-weight:800;font-size:12px;letter-spacing:.1em;padding:6px 12px;border-radius:999px}
+.best6{background:#fff;border:1px solid var(--line);border-radius:24px;padding:22px;margin-top:14px}
+.best6 h3{font-size:24px;margin-bottom:10px}
+.best6 ol{margin-left:20px}
+.best6 li{margin:10px 0;color:#33465e}
+.best6 li b{color:var(--navy)}
+.benefits{counter-reset:ben}
+.benefits ol{list-style:none;display:grid;gap:12px;margin-top:16px}
+@media(min-width:640px){.benefits ol{grid-template-columns:1fr 1fr}}
+.benefits li{counter-increment:ben;background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 16px 16px 52px;position:relative;color:#33465e}
+.benefits li:before{content:counter(ben);position:absolute;left:14px;top:14px;width:26px;height:26px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+.benefits li b{color:var(--navy)}
 .card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:20px}
 .card h3{font-size:22px;margin-bottom:6px}.card p,.card li{color:#33465e}.card ul{margin:8px 0 0 18px}.card li{margin:5px 0}
 table{width:100%;border-collapse:collapse;background:#fff;border-radius:18px;overflow:hidden;margin-top:16px;font-size:15px}
@@ -66,21 +77,58 @@ footer a{color:#fff}.flinks{display:flex;flex-wrap:wrap;gap:8px 18px;margin:16px
 <div class="wrap hero">
 <p class="eyebrow">Pricing</p>
 <h1>One clear price. No surprises.</h1>
-<p class="lede">Samo sells two levels of service. The Standard plan is <strong>$79.99 a month</strong>. Premium is Samo's much more expensive, higher-end service at <strong>$188 a month</strong>, with <strong>1,000 included minutes</strong>, arranged by callback. Minutes beyond the 1,000 included minutes are $0.25 per minute. No setup maze.</p>
+<p class="lede">Samo sells two levels of service. The Standard plan is <strong>$79.99 a month</strong>, with <strong>3,000 included minutes</strong>. Minutes beyond the 3,000 included minutes are $0.03 per minute. Premium is Samo's most natural, most human-sounding service at <strong>$188 a month</strong>, with <strong>1,000 included minutes</strong>, arranged by callback. Minutes beyond the 1,000 included minutes are $0.25 per minute. No setup maze.</p>
 </div>
 
 <section><div class="wrap"><div class="grid">
 <div class="pricecard"><p>MOST POPULAR</p><h3>Standard</h3><p><span class="amt">$79.99</span>/ month</p><p>The full AI receptionist for your business.</p>
-<ul><li>Answers every call, 24/7</li><li>Talks with callers in natural conversation</li><li>Explains your business, hours &amp; services</li><li>Takes orders, requests &amp; bookings</li><li>Answers callers' questions</li><li>Arranges callbacks, with clear notes</li></ul>
+<ul><li>Answers every call, 24/7</li><li>Talks with callers in natural conversation</li><li>Explains your business, hours &amp; services</li><li>Takes orders, requests &amp; bookings</li><li>Answers callers' questions</li><li>Arranges callbacks, with clear notes</li><li>3,000 included minutes</li></ul>
+<p>Minutes beyond the 3,000 included minutes are $0.03 per minute.</p>
 <a class="btn btn-orange" href="sign-up.html">Sign up — Standard $79.99/mo</a></div>
-<div class="premcard"><span class="premtag">HIGHER-END SERVICE</span><h3 style="margin-top:10px">Premium</h3><p><span class="amt">$188</span>/ month</p><p><strong>Arranged by callback</strong></p><p>Premium is Samo's much more expensive, higher-end service, for businesses that need more. The callback is how we set it up with you — we talk it through with you first.</p>
-<ul><li>Everything in Standard</li><li>1,000 included minutes</li><li>A premium option, tailored to your business</li><li>Arranged by callback — the callback sets it up</li></ul>
+<div class="premcard"><span class="premtag">HIGHER-END SERVICE</span><h3 style="margin-top:10px">Premium</h3><p><span class="amt">$188</span>/ month</p><p><strong>Arranged by callback</strong></p><p>Premium is Samo's most natural, most human-sounding service — the highest-end conversation Samo offers, for businesses that need more.</p>
+<ul><li>Everything in Standard</li><li>Our most natural, human-sounding conversation</li><li>Real back-and-forth — callers can talk over Samo, interrupt, correct themselves, and jump in; Samo listens while it speaks and keeps up</li><li>1,000 included minutes</li><li>Personal callback setup — set up personally, by callback</li></ul>
 <a class="btn btn-navy" href="sign-up.html">Request a Premium callback</a>
 <p style="margin-top:10px">Choose “Premium — $188/month” in the sign-up form and we will call you back to talk it through and set it up.</p>
 <p style="margin-top:10px">Minutes beyond the 1,000 included minutes are $0.25 per minute.</p></div>
-</div></div></section>
+</div>
+<div class="best6"><h3>What Premium does that voicemail never could — the best six</h3>
+<ol>
+<li><b>It is a real conversation, not a recording.</b> The caller's need is sorted there and then — no message left behind, no hoping someone calls back.</li>
+<li><b>It sounds natural, with a natural rise and fall, pauses, and small everyday sounds.</b> Callers relax and talk normally, instead of slowing down, raising their voice, or hanging up.</li>
+<li><b>It takes bookings and appointments during the call.</b> Money-making bookings land even when nobody is free to answer, instead of the caller ringing a rival who picked up.</li>
+<li><b>It checks important details, repeats them back, and asks again when something is unclear.</b> Fewer wrong bookings, wrong times, and wrong numbers.</li>
+<li><b>It answers when you are busy, on another call, or away — including outside hours.</b> It reaches the callers voicemail would lose: the ones who will not leave a message, and the ones who hang up at the beep.</li>
+<li><b>You get a clear written record of what was agreed.</b> Act in seconds, instead of replaying voicemail and guessing at unclear words.</li>
+</ol></div>
+</div></section>
 
-<section class="alt"><div class="wrap">
+<section class="alt" id="premium-benefits"><div class="wrap benefits">
+<p class="eyebrow">Premium benefits</p><h2>What Premium does that voicemail never could.</h2>
+<p class="lede">The full nineteen — what a Premium call does for your caller, and for you.</p>
+<ol>
+<li><b>Real conversation, not a recording</b> — the caller's need sorted on that call.</li>
+<li><b>Sounds natural</b> — rise and fall, pauses, small everyday sounds; callers relax and talk normally.</li>
+<li><b>Listens while it speaks</b> — interruptions, corrections, start-overs mid-sentence are followed; nobody is trapped listening.</li>
+<li><b>Keeps track of the conversation</b> — follow-ups and changes of mind on dates, times, numbers; no repeating, no starting over; the business gets the right details.</li>
+<li><b>Understands ordinary messy speech</b> — no keypad menus, no rigid commands; older callers and hurried callers finish what they rang for.</li>
+<li><b>Answers questions during the call</b> — hours, prices, policies, from the business's own information; the owner stops returning calls just to give out basics.</li>
+<li><b>Takes bookings and appointments in the call</b> — bookings land when nobody is free to answer.</li>
+<li><b>Takes orders and requests, collects the details, reads them back</b> — a usable order, not a "call me back" message.</li>
+<li><b>Checks and repeats back important details; asks again when unclear</b> — fewer wrong bookings, times, numbers.</li>
+<li><b>Finishes the job in the same call</b> — no message-callback-second-call chain; no voicemail grind for the owner.</li>
+<li><b>Answers when the owner is busy, on another call, or away, including outside hours</b> — reaches callers voicemail would lose.</li>
+<li><b>Gives the caller a clear confirmation at the end</b> — fewer "did you get my message?" calls; callers trust and show up.</li>
+<li><b>Replies at a natural speed and understands pauses</b> — the call feels like a person; callers stay and give the details.</li>
+<li><b>Checks "can you hear me?" and recovers on a bad line</b> — fewer failed calls and wrong details.</li>
+<li><b>Knows when it is stuck and hands over to a person instead of guessing</b> — no wrong answers, no false bookings.</li>
+<li><b>Remembers what the caller already said in the same call</b> — shorter calls, complete details.</li>
+<li><b>Understands fast or unclear speech</b> — more callers served without a human stepping in.</li>
+<li><b>Arranges a real callback</b> — name, number, what it's about; the owner calls back once, already knowing the question.</li>
+<li><b>The owner gets a clear written record of what was agreed</b> — act in seconds, not voicemail replay.</li>
+</ol>
+</div></section>
+
+<section><div class="wrap">
 <p class="eyebrow">What Standard includes</p><h2>Everything in Standard, spelled out.</h2>
 <div class="grid">
 <div class="card"><h3>💬 Every call, answered</h3><p>Samo answers every call, 24/7 — nights, weekends, holidays, lunch breaks, and busy days. A caller never reaches a dead line.</p></div>
@@ -96,7 +144,10 @@ footer a{color:#fff}.flinks{display:flex;flex-wrap:wrap;gap:8px 18px;margin:16px
 <tr><td>Takes orders, requests &amp; bookings</td><td>Included</td><td>Included</td></tr>
 <tr><td>Answers callers' questions</td><td>Included</td><td>Included</td></tr>
 <tr><td>Arranges callbacks, with clear notes</td><td>Included</td><td>Included</td></tr>
-<tr><td>Included minutes</td><td>—</td><td>1,000</td></tr>
+<tr><td>Conversation</td><td>Natural conversation</td><td>Our most natural, human-sounding conversation — real back-and-forth</td></tr>
+<tr><td>Callers can talk over Samo</td><td>—</td><td>Yes — it listens while it speaks</td></tr>
+<tr><td>Included minutes</td><td>3,000</td><td>1,000</td></tr>
+<tr><td>Minutes past the included minutes</td><td>$0.03 per minute</td><td>$0.25 per minute</td></tr>
 <tr><td>Price</td><td>$79.99/month</td><td>$188/month</td></tr>
 </tbody></table>
 <p style="margin-top:14px">Premium is a tailored, higher-end option for businesses that need more. It includes 1,000 minutes. Minutes beyond the 1,000 included minutes are $0.25 per minute. It is arranged by callback — we talk it through with you first, and the callback is how we set it up.</p>
@@ -109,7 +160,7 @@ footer a{color:#fff}.flinks{display:flex;flex-wrap:wrap;gap:8px 18px;margin:16px
 
 <section><div class="wrap"><div class="final">
 <h2>Stop missing calls. Start answering every one.</h2>
-<p>Standard is $79.99/month. Premium is $188/month, with 1,000 included minutes, arranged by callback.</p>
+<p>Standard is $79.99/month, with 3,000 included minutes. Premium is $188/month, with 1,000 included minutes, arranged by callback.</p>
 <a class="btn btn-orange" href="sign-up.html">Get Samo — $79.99/month →</a><br><br>
 <a class="btn btn-white" href="tel:+18443263636">📞 (844) 326-3636</a>
 </div></div></section>
@@ -119,7 +170,7 @@ footer a{color:#fff}.flinks{display:flex;flex-wrap:wrap;gap:8px 18px;margin:16px
 <p>Your AI receptionist. Every call answered, 24/7.</p>
 <p>Call Samo: <a href="tel:+18443263636">(844) 326-3636</a></p>
 <div class="flinks"><a href="index.html">Home</a><a href="how-it-works.html">How it works</a><a href="sign-up.html">Sign up</a><a href="faq.html">FAQ</a><a href="about-contact.html">About &amp; Contact</a></div>
-<p>The short version — Standard plan: $79.99/month. Premium: $188/month, 1,000 included minutes, arranged by callback. For businesses nationwide.</p>
+<p>The short version — Standard plan: $79.99/month, 3,000 included minutes. Premium: $188/month, 1,000 included minutes, arranged by callback. For businesses nationwide.</p>
 <small>© 2026 Samo. All rights reserved. · Samo is an AI receptionist service for businesses.</small>
 </div></footer>
 <div class="stickybar"><a class="btn btn-orange" href="tel:+18443263636">📞 Call Samo</a><a class="btn btn-white" href="sign-up.html">Sign up — $79.99/mo</a></div>
